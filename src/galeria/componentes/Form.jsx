@@ -1,6 +1,7 @@
-export const Form = () => {
-  const handleSubmit = ev => {
+export const Form = ({state, setState}) => {
+  const handleSubmit = (ev) => {
     ev.preventDefault();
+    
     const categoria = ev.target.value.trim();
     setState([categoria, ...state])
     ev.target.reset();
