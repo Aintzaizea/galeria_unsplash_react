@@ -14,7 +14,7 @@ function App() {
       </main>
 
       <footer>
-        Este es el footer
+        <p>Este es el footer</p>
       </footer>
 
 
