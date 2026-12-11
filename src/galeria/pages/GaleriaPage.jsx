@@ -4,11 +4,11 @@ import { Form } from "../componentes/Form";
 
 export const GaleriaPage = () => {
 
-    const [categorias, setCategorias]= useState(['naturaleza', 'ciuadad'])
+    const [categorias, setCategorias]= useState(['naturaleza', 'ciudad'])
         {/*abajo será de momento como ejemplo */}
     const fotosApi= [1,2,3,4,5,6]
 
-    {/*console.log(categorias)*/}
+    console.log(categorias)
 
     {/* AQUI VA LA LOGICA */ }
 
