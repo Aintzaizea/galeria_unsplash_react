@@ -1,3 +1,6 @@
+import { Card } from "../componentes/Card";
+
+
 export const GaleriaContainer = ({ categoria }) => {
 
 
@@ -14,11 +17,12 @@ export const GaleriaContainer = ({ categoria }) => {
                 {/*consulta fetch => JSON con las imágenes */}
                 {fotosApi.map((foto) => {
                     return (
-                        <article key={foto}>
-                            <h3>foto.title</h3>
-                            <div>foto.image</div>
-                            <p>descripción</p>
-                        </article>
+                        <Card/>
+                        // <article key={foto}>
+                        //     <h3>foto.title</h3>
+                        //     <div>foto.image</div>
+                        //     <p>descripción</p>
+                        // </article>
                     );
                 })}
             </div>
