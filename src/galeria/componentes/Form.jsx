@@ -3,7 +3,12 @@ export const Form = ({state, setState}) => {
     ev.preventDefault();
     
     const categoria = ev.target.categoria.value.trim();
-    setState([categoria, ...state])
+
+    if(categoria.length <1) return
+
+    if (state.includes(categoria.toLowerCase)) return 
+
+    setState([categoria.toLowerCase(), ...state])
     ev.target.reset();
     
     
