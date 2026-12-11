@@ -8,6 +8,8 @@ export const GaleriaPage = () => {
         {/*abajo será de momento como ejemplo */}
     const fotosApi= [1,2,3,4,5,6]
 
+    {/*console.log(categorias)*/}
+
     {/* AQUI VA LA LOGICA */ }
 
     return (
@@ -45,21 +47,21 @@ export const GaleriaPage = () => {
     
 
             {/* abre galeria de la primera categoria */}
-            <h2>{naturaleza}</h2>
+            <h2>naturaleza</h2>
             {/* imagen 1 */}
             {/* imagen 2 */}
             {/* imagen 3 */}
             {/* cierra galeria de la primera categoria */}
 
             {/* abre galeria de la segunda categoria */}
-            <h2>{ciudad}</h2>
+            <h2>ciudad</h2>
             {/* imagen 1 */}
             {/* imagen 2 */}
             {/* imagen 3 */}
             {/* cierra galeria de la segunda categoria */}
 
             {/* abre galeria de la tercera categoria */}
-            <h2>{animales}</h2>
+            <h2>animales</h2>
             {/* imagen 1 */}
             {/* imagen 2 */}
             {/* imagen 3 */}

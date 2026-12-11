@@ -5,6 +5,7 @@ export const Form = ({state, setState}) => {
     const categoria = ev.target.value.trim();
     setState([categoria, ...state])
     ev.target.reset();
+    
   };
 
   return (
