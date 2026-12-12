@@ -1,17 +1,18 @@
-export const Form = ({state, setState}) => {
-  const handleSubmit = (ev) => {
+export const Form = ({ onBuscar }) => {
+  const handleSubmit = async (ev) => {
     ev.preventDefault();
-    
-    const categoria = ev.target.categoria.value.trim();
 
-    if(categoria.length <1) return
+    const categoria = ev.target.categoria.value.trim().toLowerCase();
 
-    if (state.includes(categoria.toLowerCase)) return 
+    if (categoria.length < 1) return
 
-    setState([categoria.toLowerCase(), ...state])
     ev.target.reset();
-    
-    
+
+    try {
+      await onBuscar(categoria);
+    } catch (error) {
+      console.error("Error al buscar fotos:", error.message);
+    }
   };
 
   return (

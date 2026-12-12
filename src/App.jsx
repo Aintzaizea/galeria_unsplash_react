@@ -1,5 +1,6 @@
 import './App.css'
 import { GaleriaPage } from './galeria/pages/Galeriapage'
+  
 
 function App() {
 

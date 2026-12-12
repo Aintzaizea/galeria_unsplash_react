@@ -1,13 +1,11 @@
-
-
 export const Card = ({foto}) => {
-
-
     return (
         <article>
-            <h3>{foto}</h3>
-            <div>image</div>
-            <p>descripción</p>
+            <p>{foto.user.name}</p>
+            <img src={foto.urls.small} alt={foto.alt_description} />
+            <p>{foto.description}</p>
+            
+            
         </article>
     )
 }
