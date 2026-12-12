@@ -17,12 +17,12 @@ export const Form = ({ onBuscar }) => {
 
   return (
     <div>
-        <h2>Formulario de búsqueda de categorías</h2>
+        <h2>Búsqueda</h2>
         <form onSubmit={handleSubmit} action="">
             <input type="text" 
             name="categoria" 
             id="categoria" 
-            placeholder="buscar" />
+            placeholder="Ej... perritos" />
             <input type="submit"/>
         </form>
     </div>

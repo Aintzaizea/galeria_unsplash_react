@@ -7,7 +7,7 @@ function App() {
   return (
     <>
       <header>
-        <p>Este es el encabezado</p>
+        <p></p>
       </header>
 
       <main>
@@ -15,7 +15,7 @@ function App() {
       </main>
 
       <footer>
-        <p>Este es el footer</p>
+        <p></p>
       </footer>
 
 
