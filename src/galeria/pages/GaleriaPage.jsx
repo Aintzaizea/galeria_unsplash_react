@@ -15,7 +15,7 @@ const obtenerFtPorCategoria = async (nombre, page= 1)=>{
     if (!respuesta.ok) {
         throw new Error(`Error al buscar fotos (${respuesta.status})`);
     }
-    
+
     const data = await respuesta.json();
     // Devolvemos tanto las fotos como el total de páginas que tiene Unsplash
     return {
@@ -40,6 +40,12 @@ export const GaleriaPage = () => {
         
         // Al buscar por primera vez, empieza en la página 1
         const {fotos, totalPaginas} = await obtenerFtPorCategoria(nombre, 1);
+
+        //si el usuario escribe snaskjndj, o si escribe palabra repetida, devolveremos mensaje:
+        if (fotos.length === 0) {
+            alert(`No se encontraron imágenes para "${nombre}".`);
+            return;
+        }
 
         //vamos añadir la más reciente al incio junto con los datos de paginación
         setCategorias ((prev) =>[{nombre, fotos, pagina: 1, totalPaginas}, ...prev]);
