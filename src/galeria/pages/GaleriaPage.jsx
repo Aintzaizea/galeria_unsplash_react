@@ -15,6 +15,7 @@ const obtenerFtPorCategoria = async (nombre, page= 1)=>{
     if (!respuesta.ok) {
         throw new Error(`Error al buscar fotos (${respuesta.status})`);
     }
+    
     const data = await respuesta.json();
     // Devolvemos tanto las fotos como el total de páginas que tiene Unsplash
     return {
