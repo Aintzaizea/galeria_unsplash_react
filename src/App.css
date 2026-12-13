@@ -1,3 +1,23 @@
+/* --- Normalización cross-browser (Chrome, Firefox, Opera, Safari) --- */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button,
+input {
+  font-family: inherit;
+  -webkit-appearance: none;
+  appearance: none;
+}
+
+img {
+  max-width: 100%;
+  display: block;
+}
+
+
 /* App: header, main, footer */
 header,
 footer {
@@ -75,5 +95,24 @@ article img {
 
   main {
     padding: 0.5rem;
+  }
+}
+
+/* Paginación */
+.paginacion {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+  width: 100%;
+  margin: 1rem 0;
+  padding: 0;
+}
+
+@media (max-width: 600px) {
+  .paginacion {
+    flex-wrap: wrap;
+    gap: 0.5rem;
   }
 }
