@@ -1,5 +1,5 @@
 import './App.css'
-import { GaleriaPage } from './galeria/pages/Galeriapage'
+import { GaleriaPage } from './galeria/pages/GaleriaPage.jsx'
   
 
 function App() {
